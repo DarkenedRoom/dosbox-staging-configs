@@ -41,6 +41,7 @@ Combat flight sims
 
 Space sims
 
+- Elite Plus (Rainbird / MicroProse)
 - Frontier: Elite II (David Braben)
 - Privateer 2: The Darkening (Origin)
 - Wing Commander (Origin)

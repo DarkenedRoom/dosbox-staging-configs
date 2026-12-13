@@ -12,6 +12,7 @@ Flight sims
 - Gunship 2000 (MicroProse)
 - Harrier Jump Jet (MicroProse)
 - Heroes of the 357th (Electronic Arts)
+- Hind (Digital Integration)
 - LHX Attack Chopper (Electronic Arts)
 - MiG-29: Deadly Adversary of Falcon 3.0 (Spectrum Holobyte)
 - Navy Strike (Rowan)

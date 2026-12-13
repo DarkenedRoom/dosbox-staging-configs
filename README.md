@@ -8,6 +8,7 @@ Flight sims
 - A-10 Tank Killer (Dynamix)
 - Aces Of The Pacific (Dynamix)
 - Aces Over Europe (Dynamix)
+- Air Power: Battle in the Skies (Rowan)
 - F-22 Lightning II (NovaLogic)
 - Flight of the Intruder (Rowen / Spectrum Holobyte)
 - Gunship 2000 (MicroProse)

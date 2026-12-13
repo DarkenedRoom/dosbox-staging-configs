@@ -24,6 +24,7 @@ Flight sims
 - Su-27 Flanker / Su-27 Flanker: Squadron Commander's Edition (Flying Legends / Eagle Dynamics)
 - Super-VGA Harrier (Domark)
 - TFX (Digital Image Design)
+- Tornado (Digital Integration)
 
 Space sims
 

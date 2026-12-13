@@ -34,6 +34,7 @@ Space sims
 - Wing Commander II: Vengeance of the Kilrathi (Origin)
 - Wing Commander III: Heart of the Tiger (Origin)
 - Wing Commander IV: The Price of Freedom (Origin)
+- Wing Commander: Privateer (Origin)
 
 Sub sims
 

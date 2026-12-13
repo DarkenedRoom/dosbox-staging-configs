@@ -38,6 +38,7 @@ Space sims
 
 Sub sims
 
+- 688 Attack Sub (Electronic Arts)
 - Silent Service II (MicroProse)
 - Subwar 2050 (Particle Systems)
 

@@ -29,6 +29,10 @@ Space sims
 - Wing Commander III: Heart of the Tiger (Origin)
 - Wing Commander IV: The Price of Freedom (Origin)
 
+Tank sims
+
+- M1 Tank Platoon (MicroProse)
+
 Windows
 
 - Windows 3.x (Microsoft)

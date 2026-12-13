@@ -17,6 +17,7 @@ Combat flight sims
 - AV8B Harrier Assault (Domark)
 - Black Knight: Marine Strike Fighter (SE Software / FormGen)
 - Chuck Yeager's Air Combat (Electronic Arts)
+- EF2000 (Digital Image Design)
 - F-22 Lightning II (NovaLogic)
 - Falcon 3.0 / Gold (Spectrum Holobyte)
 - Fleet Defender (MicroProse)

@@ -10,6 +10,7 @@ Flight sims
 - Aces Over Europe (Dynamix)
 - Air Power: Battle in the Skies (Rowan)
 - Apache [Longbow] (Digital Integration)
+- AV8B Harrier Assault (Domark)
 - F-22 Lightning II (NovaLogic)
 - Flight of the Intruder (Rowen / Spectrum Holobyte)
 - Gunship 2000 (MicroProse)

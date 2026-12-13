@@ -22,6 +22,7 @@ Flight sims
 - Pacific Strike (Origin)
 - Strike Commander (Origin)
 - Su-27 Flanker / Su-27 Flanker: Squadron Commander's Edition (Flying Legends / Eagle Dynamics)
+- Super-VGA Harrier (Domark)
 
 Space sims
 

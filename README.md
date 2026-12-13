@@ -18,6 +18,7 @@ Combat flight sims
 - Black Knight: Marine Strike Fighter (SE Software / FormGen)
 - Chuck Yeager's Air Combat (Electronic Arts)
 - F-22 Lightning II (NovaLogic)
+- Fleet Defender (MicroProse)
 - Flight of the Intruder (Rowen / Spectrum Holobyte)
 - Gunship 2000 (MicroProse)
 - Harrier Jump Jet (MicroProse)

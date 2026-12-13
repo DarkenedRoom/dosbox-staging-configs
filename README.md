@@ -23,6 +23,7 @@ Combat flight sims:
 - F-16 Fighting Falcon (Digital Integration)
 - F-19 Stealth Fighter (MicroProse)
 - F-22 Lightning II (NovaLogic)
+- F29 Retaliator (Digital Image Design / Ocean)
 - Falcon 3.0 / Gold (Spectrum Holobyte)
 - Fleet Defender (MicroProse)
 - Flight of the Intruder (Rowen / Spectrum Holobyte)

@@ -9,7 +9,7 @@ Flight sims
 - Aces Of The Pacific (Dynamix)
 - Aces Over Europe (Dynamix)
 - Air Power: Battle in the Skies (Rowan)
-- Apache [Longbow] (Digital integration)
+- Apache [Longbow] (Digital Integration)
 - F-22 Lightning II (NovaLogic)
 - Flight of the Intruder (Rowen / Spectrum Holobyte)
 - Gunship 2000 (MicroProse)

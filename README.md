@@ -12,6 +12,7 @@ Flight sims
 - Apache [Longbow] (Digital Integration)
 - AV8B Harrier Assault (Domark)
 - Black Knight: Marine Strike Fighter (SE Software / FormGen)
+- Chuck Yeager's Air Combat (Electronic Arts)
 - F-22 Lightning II (NovaLogic)
 - Flight of the Intruder (Rowen / Spectrum Holobyte)
 - Gunship 2000 (MicroProse)

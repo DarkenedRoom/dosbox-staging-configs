@@ -29,6 +29,6 @@ Space sims
 - Wing Commander III: Heart of the Tiger (Origin)
 - Wing Commander IV: The Price of Freedom (Origin)
 
-Other
+Windows
 
 - Windows 3.x (Microsoft)

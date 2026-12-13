@@ -21,6 +21,7 @@ Combat flight sims
 - F-15 Strike Eagle II (MicroProse)
 - F-15 Strike Eagle III (MicroProse)
 - F-16 Fighting Falcon (Digital Integration)
+- F-19 Stealth Fighter (MicroProse)
 - F-22 Lightning II (NovaLogic)
 - Falcon 3.0 / Gold (Spectrum Holobyte)
 - Fleet Defender (MicroProse)

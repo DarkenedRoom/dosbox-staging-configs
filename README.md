@@ -11,6 +11,7 @@ A collection of DOSBox Staging configurations and DOSBox Staging compatible laun
 - Pacific Strike (Origin)
 - SU-27 Flanker / SU-27 Flanker: Squadron Commander's Edition (Flying Legends / Eagle Dynamics)
 - Wing Commander I+II (Origin)
+- Wing Commander III (Origin)
 - Wing Commander IV (Origin)
 
 * Windows 3.x (Microsoft)

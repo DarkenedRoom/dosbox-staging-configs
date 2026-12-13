@@ -21,7 +21,7 @@ Flight sims
 - Pacific Strike (Origin)
 - SU-27 Flanker / SU-27 Flanker: Squadron Commander's Edition (Flying Legends / Eagle Dynamics)
 
-Space Sims
+Space sims
 
 - Frontier: Elite II (David Braben)
 - Wing Commander (Origin)

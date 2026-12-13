@@ -2,7 +2,11 @@
 
 A collection of DOSBox Staging configurations and DOSBox Staging compatible launcher menus for a variety of DOS flight/space sims, including but not limited to:  
 
-Flight sims
+Civil flight sims
+
+- Flight Unlimited (LookingGlass Technologies)
+
+Combat flight sims
 
 - 1942: The Pacific Air War (MicroProse)
 - A-10 Tank Killer (Dynamix)

@@ -19,6 +19,7 @@ Combat flight sims
 - Chuck Yeager's Air Combat (Electronic Arts)
 - EF2000 (Digital Image Design)
 - F-15 Strike Eagle II (MicroProse)
+- F-15 Strike Eagle III (MicroProse)
 - F-22 Lightning II (NovaLogic)
 - Falcon 3.0 / Gold (Spectrum Holobyte)
 - Fleet Defender (MicroProse)

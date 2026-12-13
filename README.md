@@ -2,6 +2,8 @@
 
 A collection of DOSBox Staging configurations and DOSBox Staging compatible launcher menus for a variety of DOS flight/space sims, including but not limited to:  
 
+Flight sims
+
 - 1942: The Pacific Air War (MicroProse)
 - Aces Of The Pacific (Dynamix)
 - Aces Over Europe (Dynamix)
@@ -15,4 +17,10 @@ A collection of DOSBox Staging configurations and DOSBox Staging compatible laun
 - Wing Commander III (Origin)
 - Wing Commander IV (Origin)
 
-* Windows 3.x (Microsoft)
+Space Sims
+
+- Frontier: Elite II (David Braben)
+
+Other
+
+- Windows 3.x (Microsoft)

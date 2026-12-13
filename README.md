@@ -2,6 +2,7 @@
 
 A collection of DOSBox Staging configurations and DOSBox Staging compatible launcher menus for a variety of DOS flight/space sims, including but not limited to:  
 
+- 1942: The Pacific Air War (MicroProse)
 - Aces Of The Pacific (Dynamix)
 - Aces Over Europe (Dynamix)
 - F-22 Lightning II (NovaLogic)

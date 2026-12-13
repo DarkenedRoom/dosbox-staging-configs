@@ -20,7 +20,8 @@ Flight sims
 - MiG-29: Deadly Adversary of Falcon 3.0 (Spectrum Holobyte)
 - Navy Strike (Rowan)
 - Pacific Strike (Origin)
-- SU-27 Flanker / SU-27 Flanker: Squadron Commander's Edition (Flying Legends / Eagle Dynamics)
+- Strike Commander (Origin)
+- Su-27 Flanker / Su-27 Flanker: Squadron Commander's Edition (Flying Legends / Eagle Dynamics)
 
 Space sims
 

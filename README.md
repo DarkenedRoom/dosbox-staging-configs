@@ -35,6 +35,7 @@ Space sims
 Sub sims
 
 - Silent Service II (MicroProse)
+- Subwar 2050 (Particle Systems)
 
 Tank sims
 

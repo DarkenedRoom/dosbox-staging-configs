@@ -5,6 +5,7 @@ A collection of DOSBox Staging configurations and DOSBox Staging compatible laun
 Flight sims
 
 - 1942: The Pacific Air War (MicroProse)
+- A-10 Tank Killer (Dynamix)
 - Aces Of The Pacific (Dynamix)
 - Aces Over Europe (Dynamix)
 - F-22 Lightning II (NovaLogic)

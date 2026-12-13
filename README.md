@@ -2,11 +2,11 @@
 
 A collection of DOSBox Staging configurations and DOSBox Staging compatible launcher menus for a variety of DOS sims, including but not limited to:  
 
-Civil flight sims
+Civil flight sims:
 
 - Flight Unlimited (LookingGlass Technologies)
 
-Combat flight sims
+Combat flight sims:
 
 - 1942: The Pacific Air War (MicroProse)
 - A-10 Tank Killer (Dynamix)
@@ -43,7 +43,7 @@ Combat flight sims
 - TFX (Digital Image Design)
 - Tornado (Digital Integration)
 
-Space sims
+Space sims:
 
 - Elite Plus (Rainbird / MicroProse)
 - Frontier: Elite II (David Braben)
@@ -54,16 +54,16 @@ Space sims
 - Wing Commander IV: The Price of Freedom (Origin)
 - Wing Commander: Privateer (Origin)
 
-Sub sims
+Sub sims:
 
 - 688 Attack Sub (Electronic Arts)
 - Silent Service II (MicroProse)
 - Subwar 2050 (Particle Systems)
 
-Tank sims
+Tank sims:
 
 - M1 Tank Platoon (MicroProse)
 
-Windows
+Windows:
 
 - Windows 3.x (Microsoft)

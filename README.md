@@ -1,6 +1,6 @@
 # dosbox-staging-configs
 
-A collection of DOSBox Staging configurations and DOSBox Staging compatible launcher menus for a variety of DOS flight/space sims, including but not limited to:  
+A collection of DOSBox Staging configurations and DOSBox Staging compatible launcher menus for a variety of DOS sims, including but not limited to:  
 
 Civil flight sims
 

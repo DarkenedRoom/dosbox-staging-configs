@@ -9,6 +9,7 @@ Flight sims
 - Aces Over Europe (Dynamix)
 - F-22 Lightning II (NovaLogic)
 - Flight of the Intruder (Rowen / Spectrum Holobyte)
+- Gunship 2000 (MicroProse)
 - LHX Attack Chopper (Electronic Arts)
 - MiG-29: Deadly Adversary of Falcon 3.0 (Spectrum Holobyte)
 - Navy Strike (Rowan)

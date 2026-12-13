@@ -13,6 +13,7 @@ Flight sims
 - Harrier Jump Jet (MicroProse)
 - Heroes of the 357th (Electronic Arts)
 - Hind (Digital Integration)
+- Jane's Combat Simulations: AH-64D Longbow / Jane's Longbow Gold (Origin / Electronic Arts)
 - LHX Attack Chopper (Electronic Arts)
 - MiG-29: Deadly Adversary of Falcon 3.0 (Spectrum Holobyte)
 - Navy Strike (Rowan)

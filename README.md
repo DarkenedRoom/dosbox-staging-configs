@@ -11,6 +11,7 @@ Flight sims
 - Flight of the Intruder (Rowen / Spectrum Holobyte)
 - Gunship 2000 (MicroProse)
 - Harrier Jump Jet (MicroProse)
+- Heroes of the 357th (Electronic Arts)
 - LHX Attack Chopper (Electronic Arts)
 - MiG-29: Deadly Adversary of Falcon 3.0 (Spectrum Holobyte)
 - Navy Strike (Rowan)

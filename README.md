@@ -25,6 +25,7 @@ Flight sims
 Space sims
 
 - Frontier: Elite II (David Braben)
+- Privateer 2: The Darkening (Origin)
 - Wing Commander (Origin)
 - Wing Commander II: Vengeance of the Kilrathi (Origin)
 - Wing Commander III: Heart of the Tiger (Origin)

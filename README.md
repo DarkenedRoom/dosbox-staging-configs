@@ -11,6 +11,7 @@ Flight sims
 - Air Power: Battle in the Skies (Rowan)
 - Apache [Longbow] (Digital Integration)
 - AV8B Harrier Assault (Domark)
+- Black Knight: Marine Strike Fighter (SE Software / FormGen)
 - F-22 Lightning II (NovaLogic)
 - Flight of the Intruder (Rowen / Spectrum Holobyte)
 - Gunship 2000 (MicroProse)

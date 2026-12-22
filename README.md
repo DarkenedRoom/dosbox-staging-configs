@@ -34,6 +34,7 @@ Combat flight sims:
 - Hind (Digital Integration)
 - Jane's Combat Simulations: AH-64D Longbow / Jane's Longbow Gold (Origin / Electronic Arts)
 - JetFighter III (Mission Studios / Interplay)
+- KA-50 Hokum (Simis / Virgin Interactive Entertainment)
 - LHX Attack Chopper (Electronic Arts)
 - Megafortress (Three-Sixty Pacific / Mindscape)
 - MiG-29: Deadly Adversary of Falcon 3.0 (Spectrum Holobyte)
